@@ -1,0 +1,12 @@
+# 용인 고림 동문 디 이스트 전용 안내 페이지 robots.txt
+
+User-agent: *
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://lbm74025566-lang.github.io/sitemap.xml
